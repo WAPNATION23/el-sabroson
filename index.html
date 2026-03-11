@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Sabrosón - Pollo Broaster, a la Brasa y Más | Pide por WhatsApp</title>
+    <meta name="description" content="El Sabrosón - La mejor comida rápida. Pollo broaster, pollo a la brasa, arroz con agregados completos y salchipapas. ¡Haz tu pedido por WhatsApp!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/56936907118?text=¡Hola!%20Quiero%20hacer%20un%20pedido%20🍗" target="_blank" class="whatsapp-float" aria-label="Pedir por WhatsApp">
+        <svg viewBox="0 0 32 32" width="32" height="32" fill="white">
+            <path d="M16.004 0C7.164 0 0 7.163 0 16.004c0 2.823.737 5.584 2.138 8.012L.072 32l8.186-2.044A15.93 15.93 0 0 0 16.004 32C24.836 32 32 24.836 32 16.004 32 7.163 24.836 0 16.004 0zm0 29.39a13.36 13.36 0 0 1-7.244-2.12l-.52-.308-5.384 1.344 1.368-5.236-.34-.54A13.33 13.33 0 0 1 2.61 16.004C2.61 8.604 8.604 2.61 16.004 2.61c7.4 0 13.386 5.994 13.386 13.394 0 7.4-5.986 13.386-13.386 13.386zm7.34-10.016c-.404-.2-2.38-1.174-2.75-1.308-.37-.134-.638-.2-.906.2s-1.04 1.308-1.276 1.576-.47.302-.872.1c-.404-.2-1.704-.628-3.246-2.002-1.2-1.07-2.01-2.39-2.244-2.794-.236-.404-.026-.622.176-.824.18-.18.404-.47.606-.706.2-.236.268-.404.402-.672.134-.268.066-.502-.034-.704-.1-.2-.906-2.184-1.242-2.99-.326-.786-.66-.68-.906-.692-.236-.01-.504-.012-.772-.012a1.48 1.48 0 0 0-1.074.502c-.37.404-1.41 1.376-1.41 3.358 0 1.982 1.444 3.896 1.644 4.164.2.268 2.838 4.33 6.878 6.072.96.416 1.71.664 2.296.85.964.306 1.842.264 2.536.16.774-.116 2.38-.972 2.716-1.912.336-.94.336-1.744.236-1.912-.1-.168-.37-.268-.772-.47z"/>
+        </svg>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">🍗</span>
+                <span class="logo-text">El Sabrosón</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#pedido">Pedir</a></li>
+            </ul>
+            <a href="https://wa.me/56936907118?text=¡Hola!%20Quiero%20hacer%20un%20pedido%20🍗" target="_blank" class="nav-cta">
+                <span>Pedir Ahora</span>
+                <svg viewBox="0 0 32 32" width="18" height="18" fill="currentColor">
+                    <path d="M16.004 0C7.164 0 0 7.163 0 16.004c0 2.823.737 5.584 2.138 8.012L.072 32l8.186-2.044A15.93 15.93 0 0 0 16.004 32C24.836 32 32 24.836 32 16.004 32 7.163 24.836 0 16.004 0zm7.34 19.374c-.404-.2-2.38-1.174-2.75-1.308-.37-.134-.638-.2-.906.2s-1.04 1.308-1.276 1.576-.47.302-.872.1c-.404-.2-1.704-.628-3.246-2.002-1.2-1.07-2.01-2.39-2.244-2.794-.236-.404-.026-.622.176-.824.18-.18.404-.47.606-.706.2-.236.268-.404.402-.672.134-.268.066-.502-.034-.704-.1-.2-.906-2.184-1.242-2.99-.326-.786-.66-.68-.906-.692-.236-.01-.504-.012-.772-.012a1.48 1.48 0 0 0-1.074.502c-.37.404-1.41 1.376-1.41 3.358 0 1.982 1.444 3.896 1.644 4.164.2.268 2.838 4.33 6.878 6.072.96.416 1.71.664 2.296.85.964.306 1.842.264 2.536.16.774-.116 2.38-.972 2.716-1.912.336-.94.336-1.744.236-1.912-.1-.168-.37-.268-.772-.47z"/>
+                </svg>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menú">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-bg">
+            <img src="img/hero-bg.png" alt="El Sabrosón cocina" loading="eager">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">🔥 ¡El sabor que te enamora!</div>
+            <h1 class="hero-title">
+                <span class="hero-title-line">El</span>
+                <span class="hero-title-accent">Sabrosón</span>
+            </h1>
+            <p class="hero-subtitle">Pollo Broaster · Pollo a la Brasa · Arroz Completo · Salchipapas</p>
+            <div class="hero-actions">
+                <a href="https://wa.me/56936907118?text=¡Hola!%20Quiero%20hacer%20un%20pedido%20🍗" target="_blank" class="btn btn-primary btn-glow">
+                    <svg viewBox="0 0 32 32" width="22" height="22" fill="currentColor">
+                        <path d="M16.004 0C7.164 0 0 7.163 0 16.004c0 2.823.737 5.584 2.138 8.012L.072 32l8.186-2.044A15.93 15.93 0 0 0 16.004 32C24.836 32 32 24.836 32 16.004 32 7.163 24.836 0 16.004 0zm7.34 19.374c-.404-.2-2.38-1.174-2.75-1.308-.37-.134-.638-.2-.906.2s-1.04 1.308-1.276 1.576-.47.302-.872.1c-.404-.2-1.704-.628-3.246-2.002-1.2-1.07-2.01-2.39-2.244-2.794-.236-.404-.026-.622.176-.824.18-.18.404-.47.606-.706.2-.236.268-.404.402-.672.134-.268.066-.502-.034-.704-.1-.2-.906-2.184-1.242-2.99-.326-.786-.66-.68-.906-.692-.236-.01-.504-.012-.772-.012a1.48 1.48 0 0 0-1.074.502c-.37.404-1.41 1.376-1.41 3.358 0 1.982 1.444 3.896 1.644 4.164.2.268 2.838 4.33 6.878 6.072.96.416 1.71.664 2.296.85.964.306 1.842.264 2.536.16.774-.116 2.38-.972 2.716-1.912.336-.94.336-1.744.236-1.912-.1-.168-.37-.268-.772-.47z"/>
+                    </svg>
+                    ¡Haz tu Pedido Ahora!
+                </a>
+                <a href="#menu" class="btn btn-outline">Ver Menú</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Sabor</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">🔥</span>
+                    <span class="stat-label">Al Instante</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">⭐</span>
+                    <span class="stat-label">Calidad</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Descubre Nuestro Menú</span>
+            <div class="scroll-indicator"></div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">🍽️ Nuestro Menú</span>
+                <h2 class="section-title">Sabores que <span class="text-gradient">Enamoran</span></h2>
+                <p class="section-desc">Cada plato preparado con ingredientes frescos y el sazón que nos caracteriza</p>
+            </div>
+            <div class="menu-grid">
+                <!-- Card 1 - Broaster -->
+                <div class="menu-card" data-aos="fade-up">
+                    <div class="card-image">
+                        <img src="img/broaster.png" alt="Pollo Broaster crujiente" loading="lazy">
+                        <div class="card-badge">⭐ Popular</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Pollo Broaster</h3>
+                        <p class="card-desc">Crujiente por fuera, jugoso por dentro. Nuestro pollo broaster es irresistible con su sazón especial.</p>
+                        <div class="card-footer">
+                            <a href="https://wa.me/56936907118?text=¡Hola!%20Quiero%20pedir%20Pollo%20Broaster%20🍗" target="_blank" class="card-cta">
+                                Pedir Ahora →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 - Pollo a la Brasa -->
+                <div class="menu-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-image">
+                        <img src="img/pollo-brasa.png" alt="Pollo a la Brasa dorado" loading="lazy">
+                        <div class="card-badge fire">🔥 Favorito</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Pollo a la Brasa</h3>
+                        <p class="card-desc">Dorado a las brasas con nuestra receta secreta. Jugoso, sabroso y con ese toque ahumado único.</p>
+                        <div class="card-footer">
+                            <a href="https://wa.me/56936907118?text=¡Hola!%20Quiero%20pedir%20Pollo%20a%20la%20Brasa%20🔥" target="_blank" class="card-cta">
+                                Pedir Ahora →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 - Arroz Completo -->
+                <div class="menu-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-image">
+                        <img src="img/arroz-completo.png" alt="Arroz con agregados completos" loading="lazy">
+                        <div class="card-badge">🍚 Completo</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Arroz con Agregados</h3>
+                        <p class="card-desc">Arroz graneadito con todos los agregados: papas fritas, ensalada y el complemento perfecto.</p>
+                        <div class="card-footer">
+                            <a href="https://wa.me/56936907118?text=¡Hola!%20Quiero%20pedir%20Arroz%20con%20Agregados%20Completo%20🍚" target="_blank" class="card-cta">
+                                Pedir Ahora →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 - Salchipapas -->
+                <div class="menu-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-image">
+                        <img src="img/salchipapas.png" alt="Salchipapas con salsas" loading="lazy">
+                        <div class="card-badge">🌭 Clásico</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Salchipapas</h3>
+                        <p class="card-desc">La combinación perfecta de papas fritas doradas con salchicha y nuestras salsas caseras.</p>
+                        <div class="card-footer">
+                            <a href="https://wa.me/56936907118?text=¡Hola!%20Quiero%20pedir%20Salchipapas%20🌭" target="_blank" class="card-cta">
+                                Pedir Ahora →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="nosotros">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-tag">🏪 Sobre Nosotros</span>
+                    <h2 class="section-title">El sabor de <span class="text-gradient">siempre</span></h2>
+                    <p class="about-text">
+                        En <strong>El Sabrosón</strong>, nos apasiona la buena comida. Preparamos cada plato con ingredientes frescos y el cariño que se merece. Nuestro pollo broaster crujiente, pollo a la brasa dorado, arroz con todos los agregados y las mejores salchipapas te esperan.
+                    </p>
+                    <div class="features-list">
+                        <div class="feature">
+                            <span class="feature-icon">🍗</span>
+                            <div>
+                                <h4>Ingredientes Frescos</h4>
+                                <p>Seleccionamos los mejores ingredientes cada día</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">⚡</span>
+                            <div>
+                                <h4>Preparación Rápida</h4>
+                                <p>Tu pedido listo en minutos sin perder calidad</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">❤️</span>
+                            <div>
+                                <h4>Hecho con Amor</h4>
+                                <p>Cada plato tiene el sazón casero que nos caracteriza</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="about-image-stack">
+                        <img src="img/broaster.png" alt="Pollo broaster" class="stack-img stack-1" loading="lazy">
+                        <img src="img/pollo-brasa.png" alt="Pollo a la brasa" class="stack-img stack-2" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QR / Order Section -->
+    <section class="order-section" id="pedido">
+        <div class="container">
+            <div class="order-card">
+                <div class="order-content">
+                    <span class="section-tag light">📱 Pedido Rápido</span>
+                    <h2 class="section-title light">Escanea el QR y <span class="text-gradient">pide al toque</span></h2>
+                    <p class="order-text">
+                        ¡Es super fácil! Solo escanea el código QR con tu celular y te llevará directo a nuestro WhatsApp para que hagas tu pedido. También puedes tocar el botón de abajo.
+                    </p>
+                    <a href="https://wa.me/56936907118?text=¡Hola!%20Quiero%20hacer%20un%20pedido%20🍗" target="_blank" class="btn btn-primary btn-glow btn-large">
+                        <svg viewBox="0 0 32 32" width="24" height="24" fill="currentColor">
+                            <path d="M16.004 0C7.164 0 0 7.163 0 16.004c0 2.823.737 5.584 2.138 8.012L.072 32l8.186-2.044A15.93 15.93 0 0 0 16.004 32C24.836 32 32 24.836 32 16.004 32 7.163 24.836 0 16.004 0zm7.34 19.374c-.404-.2-2.38-1.174-2.75-1.308-.37-.134-.638-.2-.906.2s-1.04 1.308-1.276 1.576-.47.302-.872.1c-.404-.2-1.704-.628-3.246-2.002-1.2-1.07-2.01-2.39-2.244-2.794-.236-.404-.026-.622.176-.824.18-.18.404-.47.606-.706.2-.236.268-.404.402-.672.134-.268.066-.502-.034-.704-.1-.2-.906-2.184-1.242-2.99-.326-.786-.66-.68-.906-.692-.236-.01-.504-.012-.772-.012a1.48 1.48 0 0 0-1.074.502c-.37.404-1.41 1.376-1.41 3.358 0 1.982 1.444 3.896 1.644 4.164.2.268 2.838 4.33 6.878 6.072.96.416 1.71.664 2.296.85.964.306 1.842.264 2.536.16.774-.116 2.38-.972 2.716-1.912.336-.94.336-1.744.236-1.912-.1-.168-.37-.268-.772-.47z"/>
+                        </svg>
+                        Pedir por WhatsApp
+                    </a>
+                </div>
+                <div class="order-qr">
+                    <div class="qr-frame">
+                        <div class="qr-container" id="qrcode"></div>
+                        <p class="qr-label">Escanea para pedir</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">🍗</span>
+                    <span class="logo-text">El Sabrosón</span>
+                    <p class="footer-tagline">El sabor que te enamora</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#inicio">Inicio</a>
+                    <a href="#menu">Menú</a>
+                    <a href="#nosotros">Nosotros</a>
+                    <a href="#pedido">Pedir</a>
+                </div>
+                <div class="footer-contact">
+                    <a href="https://wa.me/56936907118" target="_blank" class="footer-whatsapp">
+                        <svg viewBox="0 0 32 32" width="20" height="20" fill="currentColor">
+                            <path d="M16.004 0C7.164 0 0 7.163 0 16.004c0 2.823.737 5.584 2.138 8.012L.072 32l8.186-2.044A15.93 15.93 0 0 0 16.004 32C24.836 32 32 24.836 32 16.004 32 7.163 24.836 0 16.004 0zm7.34 19.374c-.404-.2-2.38-1.174-2.75-1.308-.37-.134-.638-.2-.906.2s-1.04 1.308-1.276 1.576-.47.302-.872.1c-.404-.2-1.704-.628-3.246-2.002-1.2-1.07-2.01-2.39-2.244-2.794-.236-.404-.026-.622.176-.824.18-.18.404-.47.606-.706.2-.236.268-.404.402-.672.134-.268.066-.502-.034-.704-.1-.2-.906-2.184-1.242-2.99-.326-.786-.66-.68-.906-.692-.236-.01-.504-.012-.772-.012a1.48 1.48 0 0 0-1.074.502c-.37.404-1.41 1.376-1.41 3.358 0 1.982 1.444 3.896 1.644 4.164.2.268 2.838 4.33 6.878 6.072.96.416 1.71.664 2.296.85.964.306 1.842.264 2.536.16.774-.116 2.38-.972 2.716-1.912.336-.94.336-1.744.236-1.912-.1-.168-.37-.268-.772-.47z"/>
+                        </svg>
+                        +56 9 3690 7118
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 El Sabrosón. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- QR Code Library -->
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
